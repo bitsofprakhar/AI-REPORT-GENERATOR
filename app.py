@@ -40,7 +40,22 @@ def generate_report_content(topic, pages, level):
     Write a high-quality, formal academic report on the topic "{topic}"
     for {level} level students.
 
-    The report should be detailed enough to fill approximately {pages} pages.
+   The report should be written to TARGET approximately {pages} academic pages.
+
+Page interpretation rules:
+    - 1 academic page = 450-500 words
+
+    - The report length should SCALE with the page value
+    - Small variation (±20%) is acceptable and expected
+
+    Hard constraints:
+    - Do NOT exceed {pages} x 500 words
+    - Do NOT artificially inflate content to reach page count
+    - Prioritize clarity and academic quality over length
+
+    If the requested page count is large, distribute content evenly across     sections
+    instead of making individual sections excessively long.
+    
 
     Structure the report with the following clear section headers (do not use Markdown formatting like ** or #, just write the header on its own line):
     Title: [Insert Title Here]
